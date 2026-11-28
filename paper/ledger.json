@@ -1092,6 +1092,59 @@
      ]
     }
    }
+  },
+  "2026-11-28": {
+   "BTC_FUT": {
+    "pnl": -160.1,
+    "weights": {
+     "ORB": 0.45,
+     "TREND": 0.0,
+     "REVERT": 0.55
+    },
+    "by_strat": {
+     "ORB": -171.8,
+     "TREND": -117.1,
+     "REVERT": -150.5
+    },
+    "trades": {
+     "ORB": [
+      "BTC-USD LONG 09:25@5.996e+04 -> 10:30@5.982e+04 (stop) Rs -172"
+     ],
+     "TREND": [
+      "BTC-USD LONG 09:20@5.989e+04 -> 10:00@5.993e+04 (twap) Rs -23",
+      "BTC-USD LONG 10:05@5.997e+04 -> 10:20@5.993e+04 (twap) Rs -94"
+     ],
+     "REVERT": [
+      "BTC-USD LONG 10:30@5.982e+04 -> 10:35@5.975e+04 (stop) Rs -126",
+      "BTC-USD LONG 11:10@5.966e+04 -> 11:40@5.97e+04 (time) Rs -25"
+     ]
+    }
+   },
+   "ETH_FUT": {
+    "pnl": -41.0,
+    "weights": {
+     "ORB": 0.0,
+     "TREND": 0.0,
+     "REVERT": 1.0
+    },
+    "by_strat": {
+     "ORB": -177.5,
+     "TREND": -67.8,
+     "REVERT": -41.0
+    },
+    "trades": {
+     "ORB": [
+      "ETH-USD LONG 09:25@1664 -> 10:05@1660 (stop) Rs -177"
+     ],
+     "TREND": [
+      "ETH-USD LONG 09:20@1663 -> 10:00@1663 (twap) Rs -68"
+     ],
+     "REVERT": [
+      "ETH-USD SHORT 09:30@1665 -> 09:55@1664 (target) Rs -9",
+      "ETH-USD LONG 10:35@1654 -> 11:05@1655 (time) Rs -32"
+     ]
+    }
+   }
   }
  }
 }
