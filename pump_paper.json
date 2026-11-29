@@ -1,15 +1,6 @@
 {
- "cash": 1818.8817914702336,
- "open": {
-  "Bq8t7KDUF6iABDCywSLRWV9JU69TjT79qb5PLqe5pump": {
-   "name": "GROKTIMUS",
-   "entry": 0.000112,
-   "t0": 1795978748.8939445,
-   "rs_left": 386.0,
-   "half_sold": false,
-   "realised": 0.0
-  }
- },
+ "cash": 2009.0617361130908,
+ "open": {},
  "closed": [
   {
    "mint": "GRMRQSkBGg2Cc8Y9GePNBcJVk49YepWkXUDQBXAMpump",
@@ -365,6 +356,13 @@
    "pnl": -181.1,
    "held_h": 23.2,
    "day": "2026-11-29"
+  },
+  {
+   "mint": "Bq8t7KDUF6iABDCywSLRWV9JU69TjT79qb5PLqe5pump",
+   "name": "GROKTIMUS",
+   "pnl": -209.8,
+   "held_h": 0.2,
+   "day": "2026-11-30"
   }
  ],
  "last_summary_day": "2026-11-24",
