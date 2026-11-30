@@ -1,10 +1,34 @@
 {
- "cash": 1609.0617361130908,
+ "cash": 604.1366743421052,
  "open": {
   "CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump": {
    "name": "RIKU",
    "entry": 6.419e-05,
    "t0": 1796033394.7296276,
+   "rs_left": 386.0,
+   "half_sold": false,
+   "realised": 0.0
+  },
+  "27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump": {
+   "name": "Larpinu",
+   "entry": 8.231e-05,
+   "t0": 1796081451.8982553,
+   "rs_left": 386.0,
+   "half_sold": false,
+   "realised": 0.0
+  },
+  "skAhvoRth1tfy8T8q5LmiA8JxijkmbJyYRPqdD8pump": {
+   "name": "CS",
+   "entry": 0.0003474,
+   "t0": 1796081452.720847,
+   "rs_left": 386.0,
+   "half_sold": false,
+   "realised": 0.0
+  },
+  "DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump": {
+   "name": "ILLAMA",
+   "entry": 0.0005652,
+   "t0": 1796081453.1238036,
    "rs_left": 386.0,
    "half_sold": false,
    "realised": 0.0
@@ -372,9 +396,16 @@
    "pnl": -209.8,
    "held_h": 0.2,
    "day": "2026-11-30"
+  },
+  {
+   "mint": "V2FzvgXW835YfvMC5af1y4nFLJApje3yNoED6uRpump",
+   "name": "MOG",
+   "pnl": -195.9,
+   "held_h": 0.1,
+   "day": "2026-12-01"
   }
  ],
  "last_summary_day": "2026-11-24",
- "day": "2026-11-30",
- "added": 7045.714336753625
+ "day": "2026-12-01",
+ "added": 7436.652600640534
 }
