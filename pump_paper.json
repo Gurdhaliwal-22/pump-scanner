@@ -1,6 +1,15 @@
 {
- "cash": 2009.0617361130908,
- "open": {},
+ "cash": 1609.0617361130908,
+ "open": {
+  "CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump": {
+   "name": "RIKU",
+   "entry": 6.419e-05,
+   "t0": 1796033394.7296276,
+   "rs_left": 386.0,
+   "half_sold": false,
+   "realised": 0.0
+  }
+ },
  "closed": [
   {
    "mint": "GRMRQSkBGg2Cc8Y9GePNBcJVk49YepWkXUDQBXAMpump",
