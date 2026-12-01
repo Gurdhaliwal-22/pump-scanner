@@ -1,48 +1,6 @@
 {
- "cash": 204.13667434210515,
- "open": {
-  "CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump": {
-   "name": "RIKU",
-   "entry": 6.419e-05,
-   "t0": 1796033394.7296276,
-   "rs_left": 386.0,
-   "half_sold": false,
-   "realised": 0.0
-  },
-  "27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump": {
-   "name": "Larpinu",
-   "entry": 8.231e-05,
-   "t0": 1796081451.8982553,
-   "rs_left": 386.0,
-   "half_sold": false,
-   "realised": 0.0
-  },
-  "skAhvoRth1tfy8T8q5LmiA8JxijkmbJyYRPqdD8pump": {
-   "name": "CS",
-   "entry": 0.0003474,
-   "t0": 1796081452.720847,
-   "rs_left": 386.0,
-   "half_sold": false,
-   "realised": 0.0
-  },
-  "DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump": {
-   "name": "ILLAMA",
-   "entry": 0.0005652,
-   "t0": 1796081453.1238036,
-   "rs_left": 386.0,
-   "half_sold": false,
-   "realised": 0.0
-  },
-  "5C4KKKoqkaaxwsWcBTW3G2zrStqzrVwoztgySTmLpump": {
-   "name": "pork",
-   "entry": 6.789e-05,
-   "t0": 1796083911.120599,
-   "rs_left": 193.0,
-   "half_sold": true,
-   "realised": 463.9459125055236,
-   "entry_after_half": 0.0001684
-  }
- },
+ "cash": 840.8440575891811,
+ "open": {},
  "closed": [
   {
    "mint": "GRMRQSkBGg2Cc8Y9GePNBcJVk49YepWkXUDQBXAMpump",
@@ -411,6 +369,41 @@
    "name": "MOG",
    "pnl": -195.9,
    "held_h": 0.1,
+   "day": "2026-12-01"
+  },
+  {
+   "mint": "CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump",
+   "name": "RIKU",
+   "pnl": -299.8,
+   "held_h": 27.5,
+   "day": "2026-12-01"
+  },
+  {
+   "mint": "27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump",
+   "name": "Larpinu",
+   "pnl": -402.2,
+   "held_h": 14.1,
+   "day": "2026-12-01"
+  },
+  {
+   "mint": "skAhvoRth1tfy8T8q5LmiA8JxijkmbJyYRPqdD8pump",
+   "name": "CS",
+   "pnl": -407.6,
+   "held_h": 14.1,
+   "day": "2026-12-01"
+  },
+  {
+   "mint": "DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump",
+   "name": "ILLAMA",
+   "pnl": -409.1,
+   "held_h": 14.1,
+   "day": "2026-12-01"
+  },
+  {
+   "mint": "5C4KKKoqkaaxwsWcBTW3G2zrStqzrVwoztgySTmLpump",
+   "name": "pork",
+   "pnl": 155.4,
+   "held_h": 13.4,
    "day": "2026-12-01"
   }
  ],
