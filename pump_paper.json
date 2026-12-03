@@ -1,10 +1,18 @@
 {
- "cash": 1377.1502499067512,
+ "cash": 977.1502499067512,
  "open": {
   "4e9nAodLQ1uJSr7z3rUkruWa6fZsRkQAsgBr1USQpump": {
    "name": "TIME",
    "entry": 6.452e-05,
    "t0": 1796310689.0310102,
+   "rs_left": 386.0,
+   "half_sold": false,
+   "realised": 0.0
+  },
+  "D4tECuhQv2GVaNLVnwUNvUPphwtNHoHGJDHa1iCVi7aU": {
+   "name": "BCAT",
+   "entry": 4.137e-05,
+   "t0": 1796311947.9185936,
    "rs_left": 386.0,
    "half_sold": false,
    "realised": 0.0
