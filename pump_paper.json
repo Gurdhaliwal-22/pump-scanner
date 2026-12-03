@@ -1,6 +1,23 @@
 {
- "cash": 2000.0,
- "open": {},
+ "cash": 1200.0,
+ "open": {
+  "4e9nAodLQ1uJSr7z3rUkruWa6fZsRkQAsgBr1USQpump": {
+   "name": "TIME",
+   "entry": 6.452e-05,
+   "t0": 1796310689.0310102,
+   "rs_left": 386.0,
+   "half_sold": false,
+   "realised": 0.0
+  },
+  "6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3": {
+   "name": "QI",
+   "entry": 0.0002681,
+   "t0": 1796310689.3226047,
+   "rs_left": 386.0,
+   "half_sold": false,
+   "realised": 0.0
+  }
+ },
  "closed": [
   {
    "mint": "GRMRQSkBGg2Cc8Y9GePNBcJVk49YepWkXUDQBXAMpump",
@@ -408,6 +425,6 @@
   }
  ],
  "last_summary_day": "2026-11-24",
- "day": "2026-12-02",
+ "day": "2026-12-03",
  "added": 8595.808543051353
 }
