@@ -1,15 +1,6 @@
 {
- "cash": 1196.4157756500435,
- "open": {
-  "4e9nAodLQ1uJSr7z3rUkruWa6fZsRkQAsgBr1USQpump": {
-   "name": "TIME",
-   "entry": 6.452e-05,
-   "t0": 1796310689.0310102,
-   "rs_left": 386.0,
-   "half_sold": false,
-   "realised": 0.0
-  }
- },
+ "cash": 1368.6015537033604,
+ "open": {},
  "closed": [
   {
    "mint": "GRMRQSkBGg2Cc8Y9GePNBcJVk49YepWkXUDQBXAMpump",
@@ -427,6 +418,13 @@
    "name": "BCAT",
    "pnl": -180.7,
    "held_h": 0.3,
+   "day": "2026-12-03"
+  },
+  {
+   "mint": "4e9nAodLQ1uJSr7z3rUkruWa6fZsRkQAsgBr1USQpump",
+   "name": "TIME",
+   "pnl": -227.8,
+   "held_h": 0.8,
    "day": "2026-12-03"
   }
  ],
