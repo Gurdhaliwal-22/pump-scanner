@@ -1,10 +1,43 @@
 {
- "cash": 1600.0,
+ "cash": 0.0,
  "open": {
   "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": {
    "name": "Jesus",
    "entry": 0.0003397,
    "t0": 1796373944.7331429,
+   "rs_left": 193.0,
+   "half_sold": true,
+   "realised": 455.77882543420657,
+   "entry_after_half": 0.0008281
+  },
+  "J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump": {
+   "name": "POINTLESS",
+   "entry": 0.000178,
+   "t0": 1796405922.3651593,
+   "rs_left": 386.0,
+   "half_sold": false,
+   "realised": 0.0
+  },
+  "CN8tC8gLJeDR7npEh9RUx5oKZBw49rRVn51Sq2qApump": {
+   "name": "GOONER",
+   "entry": 0.0002168,
+   "t0": 1796405922.6861641,
+   "rs_left": 386.0,
+   "half_sold": false,
+   "realised": 0.0
+  },
+  "6wwwcmBGNFRg29yPQUKy9nuZBmPKDs5dRdAyRW8Rpump": {
+   "name": "CHAIN",
+   "entry": 0.0002393,
+   "t0": 1796405923.396512,
+   "rs_left": 386.0,
+   "half_sold": false,
+   "realised": 0.0
+  },
+  "JCHeY54hMRjrzfYnwLorUhpeV9MwhNarzu7H79h8pump": {
+   "name": "SHORTME",
+   "entry": 0.0001066,
+   "t0": 1796405923.760119,
    "rs_left": 386.0,
    "half_sold": false,
    "realised": 0.0
@@ -437,7 +470,7 @@
    "day": "2026-12-03"
   }
  ],
- "last_summary_day": "2026-12-03",
+ "last_summary_day": "2026-12-04",
  "day": "2026-12-04",
  "added": 9227.206989347993
 }
