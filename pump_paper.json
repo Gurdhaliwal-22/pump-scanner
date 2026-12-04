@@ -1,5 +1,5 @@
 {
- "cash": 432.3752940102817,
+ "cash": 648.3455338626802,
  "open": {
   "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": {
    "name": "Jesus",
@@ -14,14 +14,6 @@
    "name": "POINTLESS",
    "entry": 0.000178,
    "t0": 1796405922.3651593,
-   "rs_left": 386.0,
-   "half_sold": false,
-   "realised": 0.0
-  },
-  "CN8tC8gLJeDR7npEh9RUx5oKZBw49rRVn51Sq2qApump": {
-   "name": "GOONER",
-   "entry": 0.0002168,
-   "t0": 1796405922.6861641,
    "rs_left": 386.0,
    "half_sold": false,
    "realised": 0.0
@@ -465,6 +457,13 @@
    "name": "SHORTME",
    "pnl": -182.1,
    "held_h": 0.6,
+   "day": "2026-12-04"
+  },
+  {
+   "mint": "CN8tC8gLJeDR7npEh9RUx5oKZBw49rRVn51Sq2qApump",
+   "name": "GOONER",
+   "pnl": -184.0,
+   "held_h": 0.7,
    "day": "2026-12-04"
   }
  ],
