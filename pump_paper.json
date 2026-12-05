@@ -1,5 +1,5 @@
 {
- "cash": 1600.0,
+ "cash": 874.0730419477852,
  "open": {
   "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": {
    "name": "Jesus",
@@ -18,10 +18,18 @@
    "half_sold": false,
    "realised": 0.0
   },
-  "5mvmiqDTDRu6UEyo3ux8MMsYZyd4SD77UiEJ4BHApump": {
-   "name": "Jesus",
-   "entry": 6.818e-05,
-   "t0": 1796432191.8794312,
+  "E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump": {
+   "name": "SAFEMOON",
+   "entry": 6.185e-05,
+   "t0": 1796458636.981573,
+   "rs_left": 386.0,
+   "half_sold": false,
+   "realised": 0.0
+  },
+  "HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump": {
+   "name": "QBTC",
+   "entry": 0.001161,
+   "t0": 1796458637.4547484,
    "rs_left": 386.0,
    "half_sold": false,
    "realised": 0.0
@@ -473,6 +481,13 @@
    "pnl": -184.0,
    "held_h": 0.7,
    "day": "2026-12-04"
+  },
+  {
+   "mint": "5mvmiqDTDRu6UEyo3ux8MMsYZyd4SD77UiEJ4BHApump",
+   "name": "Jesus",
+   "pnl": -325.9,
+   "held_h": 7.3,
+   "day": "2026-12-05"
   }
  ],
  "last_summary_day": "2026-12-04",
