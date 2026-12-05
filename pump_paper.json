@@ -1,15 +1,6 @@
 {
- "cash": 1248.5354597124112,
- "open": {
-  "2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump": {
-   "name": "QUANTONK",
-   "entry": 0.0001689,
-   "t0": 1796491887.8869796,
-   "rs_left": 386.0,
-   "half_sold": false,
-   "realised": 0.0
-  }
- },
+ "cash": 1462.570408202642,
+ "open": {},
  "closed": [
   {
    "mint": "GRMRQSkBGg2Cc8Y9GePNBcJVk49YepWkXUDQBXAMpump",
@@ -504,6 +495,13 @@
    "name": "Blep",
    "pnl": -218.1,
    "held_h": 0.1,
+   "day": "2026-12-05"
+  },
+  {
+   "mint": "2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump",
+   "name": "QUANTONK",
+   "pnl": -186.0,
+   "held_h": 0.6,
    "day": "2026-12-05"
   }
  ],
