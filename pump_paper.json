@@ -1,14 +1,6 @@
 {
- "cash": 800.0,
+ "cash": 1002.4021023703195,
  "open": {
-  "9muSfA64CXcLEo5bNxKMNRqek13VGbzXr5WNMmNDpump": {
-   "name": "D33P",
-   "entry": 0.0002911,
-   "t0": 1796512945.917107,
-   "rs_left": 386.0,
-   "half_sold": false,
-   "realised": 0.0
-  },
   "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump": {
    "name": "MEMESTONK",
    "entry": 0.001406,
@@ -529,6 +521,13 @@
    "pnl": -186.0,
    "held_h": 0.6,
    "day": "2026-12-05"
+  },
+  {
+   "mint": "9muSfA64CXcLEo5bNxKMNRqek13VGbzXr5WNMmNDpump",
+   "name": "D33P",
+   "pnl": -197.6,
+   "held_h": 0.5,
+   "day": "2026-12-06"
   }
  ],
  "last_summary_day": "2026-12-05",
