@@ -1,18 +1,10 @@
 {
- "cash": 1629.4267502021494,
+ "cash": 1248.5354597124112,
  "open": {
-  "E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump": {
-   "name": "SAFEMOON",
-   "entry": 6.185e-05,
-   "t0": 1796458636.981573,
-   "rs_left": 386.0,
-   "half_sold": false,
-   "realised": 0.0
-  },
-  "8sKPkcx4vhmyDzqPxbAn66tcJ73phXm2N5RJUmAZpump": {
-   "name": "FREEZE",
-   "entry": 4.192e-05,
-   "t0": 1796461276.6819432,
+  "2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump": {
+   "name": "QUANTONK",
+   "entry": 0.0001689,
+   "t0": 1796491887.8869796,
    "rs_left": 386.0,
    "half_sold": false,
    "realised": 0.0
@@ -492,9 +484,30 @@
    "pnl": -197.2,
    "held_h": 0.7,
    "day": "2026-12-05"
+  },
+  {
+   "mint": "E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump",
+   "name": "SAFEMOON",
+   "pnl": -192.2,
+   "held_h": 9.1,
+   "day": "2026-12-05"
+  },
+  {
+   "mint": "8sKPkcx4vhmyDzqPxbAn66tcJ73phXm2N5RJUmAZpump",
+   "name": "FREEZE",
+   "pnl": -370.5,
+   "held_h": 8.4,
+   "day": "2026-12-05"
+  },
+  {
+   "mint": "5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump",
+   "name": "Blep",
+   "pnl": -218.1,
+   "held_h": 0.1,
+   "day": "2026-12-05"
   }
  ],
- "last_summary_day": "2026-12-04",
+ "last_summary_day": "2026-12-05",
  "day": "2026-12-05",
  "added": 10578.861455485312
 }
