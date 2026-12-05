@@ -1,6 +1,31 @@
 {
- "cash": 1462.570408202642,
- "open": {},
+ "cash": 800.0,
+ "open": {
+  "9muSfA64CXcLEo5bNxKMNRqek13VGbzXr5WNMmNDpump": {
+   "name": "D33P",
+   "entry": 0.0002911,
+   "t0": 1796512945.917107,
+   "rs_left": 386.0,
+   "half_sold": false,
+   "realised": 0.0
+  },
+  "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump": {
+   "name": "MEMESTONK",
+   "entry": 0.001406,
+   "t0": 1796512946.7178104,
+   "rs_left": 386.0,
+   "half_sold": false,
+   "realised": 0.0
+  },
+  "HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump": {
+   "name": "QXM",
+   "entry": 0.0001496,
+   "t0": 1796512947.0789986,
+   "rs_left": 386.0,
+   "half_sold": false,
+   "realised": 0.0
+  }
+ },
  "closed": [
   {
    "mint": "GRMRQSkBGg2Cc8Y9GePNBcJVk49YepWkXUDQBXAMpump",
@@ -506,6 +531,6 @@
   }
  ],
  "last_summary_day": "2026-12-05",
- "day": "2026-12-05",
- "added": 10578.861455485312
+ "day": "2026-12-06",
+ "added": 11116.29104728267
 }
