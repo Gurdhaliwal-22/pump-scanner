@@ -1,23 +1,13 @@
 {
- "cash": 315.4259011383393,
+ "cash": 2232.477531860837,
  "open": {
-  "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump": {
-   "name": "MEMESTONK",
-   "entry": 0.001406,
-   "t0": 1796512946.7178104,
-   "rs_left": 193.0,
-   "half_sold": true,
-   "realised": 384.6424466571835,
-   "entry_after_half": 0.002904
-  },
-  "HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump": {
-   "name": "QXM",
-   "entry": 0.0001496,
-   "t0": 1796512947.0789986,
-   "rs_left": 193.0,
-   "half_sold": true,
-   "realised": 433.70132352941175,
-   "entry_after_half": 0.0003474
+  "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump": {
+   "name": "QBTC",
+   "entry": 0.0001677,
+   "t0": 1796592962.4884524,
+   "rs_left": 386.0,
+   "half_sold": false,
+   "realised": 0.0
   }
  },
  "closed": [
@@ -550,9 +540,30 @@
    "pnl": -190.1,
    "held_h": 0.8,
    "day": "2026-12-06"
+  },
+  {
+   "mint": "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump",
+   "name": "MEMESTONK",
+   "pnl": 14.4,
+   "held_h": 22.2,
+   "day": "2026-12-07"
+  },
+  {
+   "mint": "HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump",
+   "name": "QXM",
+   "pnl": 25.6,
+   "held_h": 22.2,
+   "day": "2026-12-07"
+  },
+  {
+   "mint": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump",
+   "name": "NYSE",
+   "pnl": -207.5,
+   "held_h": 0.1,
+   "day": "2026-12-07"
   }
  ],
  "last_summary_day": "2026-12-05",
- "day": "2026-12-06",
- "added": 11116.29104728267
+ "day": "2026-12-07",
+ "added": 12800.86514614433
 }
