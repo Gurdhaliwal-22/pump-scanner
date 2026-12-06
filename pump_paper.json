@@ -1,5 +1,5 @@
 {
- "cash": 318.6076011129851,
+ "cash": 505.52621282665103,
  "open": {
   "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump": {
    "name": "MEMESTONK",
@@ -14,14 +14,6 @@
    "name": "QXM",
    "entry": 0.0001496,
    "t0": 1796512947.0789986,
-   "rs_left": 386.0,
-   "half_sold": false,
-   "realised": 0.0
-  },
-  "gyTSukXeqfo8Cjn7RuM4KCRH4cYWgBrxGodPiN1pump": {
-   "name": "guy",
-   "entry": 8.298e-05,
-   "t0": 1796530096.3522167,
    "rs_left": 386.0,
    "half_sold": false,
    "realised": 0.0
@@ -542,6 +534,13 @@
    "name": "EET",
    "pnl": -283.8,
    "held_h": 4.2,
+   "day": "2026-12-06"
+  },
+  {
+   "mint": "gyTSukXeqfo8Cjn7RuM4KCRH4cYWgBrxGodPiN1pump",
+   "name": "guy",
+   "pnl": -213.1,
+   "held_h": 0.2,
    "day": "2026-12-06"
   }
  ],
