@@ -1,5 +1,5 @@
 {
- "cash": 105.52621282665103,
+ "cash": 315.4259011383393,
  "open": {
   "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump": {
    "name": "MEMESTONK",
@@ -18,14 +18,6 @@
    "half_sold": true,
    "realised": 433.70132352941175,
    "entry_after_half": 0.0003474
-  },
-  "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": {
-   "name": "Blip",
-   "entry": 0.0001694,
-   "t0": 1796564918.1410835,
-   "rs_left": 386.0,
-   "half_sold": false,
-   "realised": 0.0
   }
  },
  "closed": [
@@ -550,6 +542,13 @@
    "name": "guy",
    "pnl": -213.1,
    "held_h": 0.2,
+   "day": "2026-12-06"
+  },
+  {
+   "mint": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
+   "name": "Blip",
+   "pnl": -190.1,
+   "held_h": 0.8,
    "day": "2026-12-06"
   }
  ],
