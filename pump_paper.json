@@ -1,5 +1,5 @@
 {
- "cash": 1277.3120855803336,
+ "cash": 877.3120855803336,
  "open": {
   "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump": {
    "name": "QBTC",
@@ -21,6 +21,14 @@
    "name": "STC",
    "entry": 6.149e-05,
    "t0": 1796647686.2711997,
+   "rs_left": 386.0,
+   "half_sold": false,
+   "realised": 0.0
+  },
+  "Ehci2UaF69BVh5bbfZEbFFuZ8zRY5Qs8XFAoXKpXpump": {
+   "name": "SI-01",
+   "entry": 7.046e-05,
+   "t0": 1796650386.2255504,
    "rs_left": 386.0,
    "half_sold": false,
    "realised": 0.0
