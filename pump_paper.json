@@ -1,5 +1,5 @@
 {
- "cash": 1032.4775318608372,
+ "cash": 1038.5113390187319,
  "open": {
   "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump": {
    "name": "QBTC",
@@ -17,19 +17,19 @@
    "half_sold": false,
    "realised": 0.0
   },
-  "CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump": {
-   "name": "BITCOINER",
-   "entry": 7.125e-05,
-   "t0": 1796612269.2992551,
-   "rs_left": 193.0,
-   "half_sold": true,
-   "realised": 412.36526315789473,
-   "entry_after_half": 0.0001575
-  },
   "467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump": {
    "name": "SCHROD",
    "entry": 0.0003623,
    "t0": 1796612269.5854454,
+   "rs_left": 193.0,
+   "half_sold": true,
+   "realised": 499.9770632072867,
+   "entry_after_half": 0.000967
+  },
+  "Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump": {
+   "name": "STC",
+   "entry": 6.149e-05,
+   "t0": 1796647686.2711997,
    "rs_left": 386.0,
    "half_sold": false,
    "realised": 0.0
@@ -585,6 +585,13 @@
    "name": "NYSE",
    "pnl": -207.5,
    "held_h": 0.1,
+   "day": "2026-12-07"
+  },
+  {
+   "mint": "CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump",
+   "name": "BITCOINER",
+   "pnl": 6.0,
+   "held_h": 9.8,
    "day": "2026-12-07"
   }
  ],
