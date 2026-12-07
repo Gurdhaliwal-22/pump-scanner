@@ -1,5 +1,5 @@
 {
- "cash": 1038.5113390187319,
+ "cash": 691.088058530927,
  "open": {
   "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump": {
    "name": "QBTC",
@@ -592,6 +592,13 @@
    "name": "BITCOINER",
    "pnl": 6.0,
    "held_h": 9.8,
+   "day": "2026-12-07"
+  },
+  {
+   "mint": "ABcmng4WpUDwTANfHDcN1gXaW7SqLfvieHuvQS4Lpump",
+   "name": "Marcello",
+   "pnl": -347.4,
+   "held_h": 0.1,
    "day": "2026-12-07"
   }
  ],
