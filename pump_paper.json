@@ -1,5 +1,5 @@
 {
- "cash": 691.088058530927,
+ "cash": 1277.3120855803336,
  "open": {
   "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump": {
    "name": "QBTC",
@@ -16,15 +16,6 @@
    "rs_left": 386.0,
    "half_sold": false,
    "realised": 0.0
-  },
-  "467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump": {
-   "name": "SCHROD",
-   "entry": 0.0003623,
-   "t0": 1796612269.5854454,
-   "rs_left": 193.0,
-   "half_sold": true,
-   "realised": 499.9770632072867,
-   "entry_after_half": 0.000967
   },
   "Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump": {
    "name": "STC",
@@ -599,6 +590,13 @@
    "name": "Marcello",
    "pnl": -347.4,
    "held_h": 0.1,
+   "day": "2026-12-07"
+  },
+  {
+   "mint": "467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump",
+   "name": "SCHROD",
+   "pnl": 186.2,
+   "held_h": 10.3,
    "day": "2026-12-07"
   }
  ],
