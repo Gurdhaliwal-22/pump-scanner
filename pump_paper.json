@@ -1,10 +1,35 @@
 {
- "cash": 2232.477531860837,
+ "cash": 1032.4775318608372,
  "open": {
   "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump": {
    "name": "QBTC",
    "entry": 0.0001677,
    "t0": 1796592962.4884524,
+   "rs_left": 386.0,
+   "half_sold": false,
+   "realised": 0.0
+  },
+  "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH": {
+   "name": "BITCOINER",
+   "entry": 0.0004174,
+   "t0": 1796612269.0101128,
+   "rs_left": 386.0,
+   "half_sold": false,
+   "realised": 0.0
+  },
+  "CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump": {
+   "name": "BITCOINER",
+   "entry": 7.125e-05,
+   "t0": 1796612269.2992551,
+   "rs_left": 193.0,
+   "half_sold": true,
+   "realised": 412.36526315789473,
+   "entry_after_half": 0.0001575
+  },
+  "467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump": {
+   "name": "SCHROD",
+   "entry": 0.0003623,
+   "t0": 1796612269.5854454,
    "rs_left": 386.0,
    "half_sold": false,
    "realised": 0.0
