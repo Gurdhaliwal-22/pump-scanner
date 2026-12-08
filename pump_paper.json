@@ -1,15 +1,6 @@
 {
- "cash": 1877.6573865436637,
- "open": {
-  "48c1ij1ZQMYZYYza6TKLwnYrVyeab1pdwY7UG9Nupump": {
-   "name": "Jerkbot",
-   "entry": 7.273e-05,
-   "t0": 1796697842.9037762,
-   "rs_left": 386.0,
-   "half_sold": false,
-   "realised": 0.0
-  }
- },
+ "cash": 2082.6078526511847,
+ "open": {},
  "closed": [
   {
    "mint": "GRMRQSkBGg2Cc8Y9GePNBcJVk49YepWkXUDQBXAMpump",
@@ -609,6 +600,13 @@
    "name": "SI-01",
    "pnl": -402.9,
    "held_h": 13.2,
+   "day": "2026-12-08"
+  },
+  {
+   "mint": "48c1ij1ZQMYZYYza6TKLwnYrVyeab1pdwY7UG9Nupump",
+   "name": "Jerkbot",
+   "pnl": -195.0,
+   "held_h": 0.5,
    "day": "2026-12-08"
   }
  ],
