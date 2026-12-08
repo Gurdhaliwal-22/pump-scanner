@@ -1,34 +1,10 @@
 {
- "cash": 877.3120855803336,
+ "cash": 1877.6573865436637,
  "open": {
-  "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump": {
-   "name": "QBTC",
-   "entry": 0.0001677,
-   "t0": 1796592962.4884524,
-   "rs_left": 386.0,
-   "half_sold": false,
-   "realised": 0.0
-  },
-  "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH": {
-   "name": "BITCOINER",
-   "entry": 0.0004174,
-   "t0": 1796612269.0101128,
-   "rs_left": 386.0,
-   "half_sold": false,
-   "realised": 0.0
-  },
-  "Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump": {
-   "name": "STC",
-   "entry": 6.149e-05,
-   "t0": 1796647686.2711997,
-   "rs_left": 386.0,
-   "half_sold": false,
-   "realised": 0.0
-  },
-  "Ehci2UaF69BVh5bbfZEbFFuZ8zRY5Qs8XFAoXKpXpump": {
-   "name": "SI-01",
-   "entry": 7.046e-05,
-   "t0": 1796650386.2255504,
+  "48c1ij1ZQMYZYYza6TKLwnYrVyeab1pdwY7UG9Nupump": {
+   "name": "Jerkbot",
+   "entry": 7.273e-05,
+   "t0": 1796697842.9037762,
    "rs_left": 386.0,
    "half_sold": false,
    "realised": 0.0
@@ -606,9 +582,37 @@
    "pnl": 186.2,
    "held_h": 10.3,
    "day": "2026-12-07"
+  },
+  {
+   "mint": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump",
+   "name": "QBTC",
+   "pnl": -268.6,
+   "held_h": 29.1,
+   "day": "2026-12-08"
+  },
+  {
+   "mint": "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH",
+   "name": "BITCOINER",
+   "pnl": -287.5,
+   "held_h": 23.8,
+   "day": "2026-12-08"
+  },
+  {
+   "mint": "Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump",
+   "name": "STC",
+   "pnl": -363.3,
+   "held_h": 13.9,
+   "day": "2026-12-08"
+  },
+  {
+   "mint": "Ehci2UaF69BVh5bbfZEbFFuZ8zRY5Qs8XFAoXKpXpump",
+   "name": "SI-01",
+   "pnl": -402.9,
+   "held_h": 13.2,
+   "day": "2026-12-08"
   }
  ],
  "last_summary_day": "2026-12-05",
- "day": "2026-12-07",
- "added": 12800.86514614433
+ "day": "2026-12-08",
+ "added": 13923.553060563996
 }
