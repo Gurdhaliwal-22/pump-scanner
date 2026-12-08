@@ -1,6 +1,15 @@
 {
- "cash": 2082.6078526511847,
- "open": {},
+ "cash": 1682.6078526511847,
+ "open": {
+  "4Gmhhs5QM4VZ1V2WrRjFJEAHiYdKDCVbn6uSoDPVpump": {
+   "name": "BISONS",
+   "entry": 7.517e-05,
+   "t0": 1796740838.3228185,
+   "rs_left": 386.0,
+   "half_sold": false,
+   "realised": 0.0
+  }
+ },
  "closed": [
   {
    "mint": "GRMRQSkBGg2Cc8Y9GePNBcJVk49YepWkXUDQBXAMpump",
