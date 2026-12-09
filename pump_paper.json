@@ -29,9 +29,10 @@
    "name": "RUMORS",
    "entry": 6.479e-05,
    "t0": 1796777474.7978587,
-   "rs_left": 386.0,
-   "half_sold": false,
-   "realised": 0.0
+   "rs_left": 193.0,
+   "half_sold": true,
+   "realised": 380.4563667232598,
+   "entry_after_half": 0.0001324
   }
  },
  "closed": [
