@@ -1,5 +1,5 @@
 {
- "cash": 557.1095289237045,
+ "cash": 157.1095289237045,
  "open": {
   "v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": {
    "name": "bullieve",
@@ -21,6 +21,14 @@
    "name": "UEI",
    "entry": 0.0008483,
    "t0": 1796776156.507137,
+   "rs_left": 386.0,
+   "half_sold": false,
+   "realised": 0.0
+  },
+  "3UwrENcuTMYZfD7z4XGYkD9VKBG5m2Qs355TfbNrpump": {
+   "name": "RUMORS",
+   "entry": 6.479e-05,
+   "t0": 1796777474.7978587,
    "rs_left": 386.0,
    "half_sold": false,
    "realised": 0.0
