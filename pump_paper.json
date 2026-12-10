@@ -1,5 +1,5 @@
 {
- "cash": 816.0712961347818,
+ "cash": 609.2943879715165,
  "open": {
   "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": {
    "name": "QEPE",
@@ -10,10 +10,10 @@
    "realised": 377.31960843373497,
    "entry_after_half": 0.0007403
   },
-  "92FCE3X8egZtan6DaFRQGmwfMPC6tasg6CbBuMEuETCH": {
-   "name": "BABYBTC",
-   "entry": 5.88e-05,
-   "t0": 1796922308.2734907,
+  "2TcJspWadRgsTnMjsRar13Z8bkYbCBv4f5dcmT1tpump": {
+   "name": "Mittens",
+   "entry": 0.0001043,
+   "t0": 1796925008.1828063,
    "rs_left": 386.0,
    "half_sold": false,
    "realised": 0.0
@@ -681,6 +681,13 @@
    "name": "HOLD",
    "pnl": -409.0,
    "held_h": 14.9,
+   "day": "2026-12-10"
+  },
+  {
+   "mint": "92FCE3X8egZtan6DaFRQGmwfMPC6tasg6CbBuMEuETCH",
+   "name": "BABYBTC",
+   "pnl": -206.8,
+   "held_h": 0.7,
    "day": "2026-12-10"
   }
  ],
