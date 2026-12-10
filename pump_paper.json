@@ -1,18 +1,26 @@
 {
- "cash": 706.4491107609332,
+ "cash": 1039.3158804316367,
  "open": {
-  "EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump": {
-   "name": "BITCAT",
-   "entry": 0.0003178,
-   "t0": 1796776156.0762844,
+  "7MBPgGTfE5nMY5fEujQaoCqyVeRSNCnE3Co6Et71ETCH": {
+   "name": "RUNES",
+   "entry": 0.0003662,
+   "t0": 1796868460.5893059,
    "rs_left": 386.0,
    "half_sold": false,
    "realised": 0.0
   },
-  "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump": {
-   "name": "UEI",
-   "entry": 0.0008483,
-   "t0": 1796776156.507137,
+  "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": {
+   "name": "QEPE",
+   "entry": 0.0003652,
+   "t0": 1796868461.0867941,
+   "rs_left": 386.0,
+   "half_sold": false,
+   "realised": 0.0
+  },
+  "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump": {
+   "name": "HOLD",
+   "entry": 0.0006874,
+   "t0": 1796868820.2442498,
    "rs_left": 386.0,
    "half_sold": false,
    "realised": 0.0
@@ -653,9 +661,23 @@
    "pnl": -225.7,
    "held_h": 11.6,
    "day": "2026-12-09"
+  },
+  {
+   "mint": "EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump",
+   "name": "BITCAT",
+   "pnl": -407.5,
+   "held_h": 25.6,
+   "day": "2026-12-10"
+  },
+  {
+   "mint": "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump",
+   "name": "UEI",
+   "pnl": -153.2,
+   "held_h": 25.6,
+   "day": "2026-12-10"
   }
  ],
  "last_summary_day": "2026-12-05",
- "day": "2026-12-09",
- "added": 14240.945207912811
+ "day": "2026-12-10",
+ "added": 15534.496097151878
 }
