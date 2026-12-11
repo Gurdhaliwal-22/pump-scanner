@@ -1,24 +1,6 @@
 {
- "cash": 609.2943879715165,
- "open": {
-  "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": {
-   "name": "QEPE",
-   "entry": 0.0003652,
-   "t0": 1796868461.0867941,
-   "rs_left": 193.0,
-   "half_sold": true,
-   "realised": 377.31960843373497,
-   "entry_after_half": 0.0007403
-  },
-  "2TcJspWadRgsTnMjsRar13Z8bkYbCBv4f5dcmT1tpump": {
-   "name": "Mittens",
-   "entry": 0.0001043,
-   "t0": 1796925008.1828063,
-   "rs_left": 386.0,
-   "half_sold": false,
-   "realised": 0.0
-  }
- },
+ "cash": 2489.2458589945595,
+ "open": {},
  "closed": [
   {
    "mint": "GRMRQSkBGg2Cc8Y9GePNBcJVk49YepWkXUDQBXAMpump",
@@ -689,9 +671,23 @@
    "pnl": -206.8,
    "held_h": 0.7,
    "day": "2026-12-10"
+  },
+  {
+   "mint": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+   "name": "QEPE",
+   "pnl": 95.3,
+   "held_h": 30.5,
+   "day": "2026-12-11"
+  },
+  {
+   "mint": "2TcJspWadRgsTnMjsRar13Z8bkYbCBv4f5dcmT1tpump",
+   "name": "Mittens",
+   "pnl": -406.0,
+   "held_h": 14.8,
+   "day": "2026-12-11"
   }
  ],
  "last_summary_day": "2026-12-10",
- "day": "2026-12-10",
- "added": 15534.496097151878
+ "day": "2026-12-11",
+ "added": 16925.20170918036
 }
