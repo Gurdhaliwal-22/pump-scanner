@@ -1,31 +1,6 @@
 {
- "cash": 698.6213301913731,
- "open": {
-  "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc": {
-   "name": "PUNCH",
-   "entry": 0.0001256,
-   "t0": 1796980408.4478905,
-   "rs_left": 386.0,
-   "half_sold": false,
-   "realised": 0.0
-  },
-  "2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH": {
-   "name": "METH",
-   "entry": 0.0001559,
-   "t0": 1797040987.9741342,
-   "rs_left": 386.0,
-   "half_sold": false,
-   "realised": 0.0
-  },
-  "7NrH2PhV7ynAFeVLWseRNkfdGqguXthi7bhK7fippump": {
-   "name": "ELON",
-   "entry": 6.316e-05,
-   "t0": 1797044107.4027686,
-   "rs_left": 386.0,
-   "half_sold": false,
-   "realised": 0.0
-  }
- },
+ "cash": 1100.8268444542612,
+ "open": {},
  "closed": [
   {
    "mint": "GRMRQSkBGg2Cc8Y9GePNBcJVk49YepWkXUDQBXAMpump",
@@ -724,9 +699,30 @@
    "pnl": -182.5,
    "held_h": 0.1,
    "day": "2026-12-12"
+  },
+  {
+   "mint": "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc",
+   "name": "PUNCH",
+   "pnl": -126.4,
+   "held_h": 31.9,
+   "day": "2026-12-12"
+  },
+  {
+   "mint": "2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH",
+   "name": "METH",
+   "pnl": -269.7,
+   "held_h": 15.1,
+   "day": "2026-12-12"
+  },
+  {
+   "mint": "7NrH2PhV7ynAFeVLWseRNkfdGqguXthi7bhK7fippump",
+   "name": "ELON",
+   "pnl": -401.7,
+   "held_h": 14.2,
+   "day": "2026-12-12"
   }
  ],
- "last_summary_day": "2026-12-10",
+ "last_summary_day": "2026-12-12",
  "day": "2026-12-12",
  "added": 16925.20170918036
 }
