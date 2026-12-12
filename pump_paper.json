@@ -1,5 +1,5 @@
 {
- "cash": 1281.1110858227723,
+ "cash": 1098.621330191373,
  "open": {
   "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc": {
    "name": "PUNCH",
@@ -708,6 +708,13 @@
    "name": "CLAVICULAR",
    "pnl": -408.1,
    "held_h": 0.2,
+   "day": "2026-12-12"
+  },
+  {
+   "mint": "Bj2eMQrPiW4BDgmYtmppFfuJbrXYMJGVSCup8G7dpump",
+   "name": "TRUMPMAS",
+   "pnl": -182.5,
+   "held_h": 0.1,
    "day": "2026-12-12"
   }
  ],
