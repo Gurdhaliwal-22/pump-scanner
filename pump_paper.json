@@ -1,14 +1,6 @@
 {
- "cash": 1200.0,
+ "cash": 1399.3219535283993,
  "open": {
-  "6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump": {
-   "name": "2HEARTS",
-   "entry": 0.0002324,
-   "t0": 1797321081.4559484,
-   "rs_left": 386.0,
-   "half_sold": false,
-   "realised": 0.0
-  },
   "9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump": {
    "name": "BASILISK",
    "entry": 0.0005391,
@@ -751,6 +743,13 @@
    "pnl": -405.9,
    "held_h": 11.2,
    "day": "2026-12-14"
+  },
+  {
+   "mint": "6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump",
+   "name": "2HEARTS",
+   "pnl": -200.7,
+   "held_h": 0.2,
+   "day": "2026-12-15"
   }
  ],
  "last_summary_day": "2026-12-12",
