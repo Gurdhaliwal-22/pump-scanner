@@ -1,5 +1,5 @@
 {
- "cash": 1190.8676300500836,
+ "cash": 946.0753445471249,
  "open": {
   "8rSfvR7p61uyQ1P9Z3zqfeszSxGWv7bKYsu3wkacpump": {
    "name": "GIVEMAS",
@@ -764,6 +764,13 @@
    "name": "BASILISK",
    "pnl": -409.1,
    "held_h": 19.5,
+   "day": "2026-12-16"
+  },
+  {
+   "mint": "AcYu4BAEuaFpD5C9cnRYE7fv9fvkU8dSLdFqwPjqpump",
+   "name": "MIMI",
+   "pnl": -244.8,
+   "held_h": 0.0,
    "day": "2026-12-16"
   }
  ],
