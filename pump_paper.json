@@ -1,14 +1,6 @@
 {
- "cash": 946.0753445471249,
+ "cash": 940.7062472634863,
  "open": {
-  "8rSfvR7p61uyQ1P9Z3zqfeszSxGWv7bKYsu3wkacpump": {
-   "name": "GIVEMAS",
-   "entry": 9.498e-05,
-   "t0": 1797391408.8119068,
-   "rs_left": 386.0,
-   "half_sold": false,
-   "realised": 0.0
-  },
   "3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump": {
    "name": "Zach",
    "entry": 0.0001387,
@@ -771,6 +763,13 @@
    "name": "MIMI",
    "pnl": -244.8,
    "held_h": 0.0,
+   "day": "2026-12-16"
+  },
+  {
+   "mint": "8rSfvR7p61uyQ1P9Z3zqfeszSxGWv7bKYsu3wkacpump",
+   "name": "GIVEMAS",
+   "pnl": -405.4,
+   "held_h": 0.4,
    "day": "2026-12-16"
   }
  ],
