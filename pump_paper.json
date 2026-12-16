@@ -1,14 +1,6 @@
 {
- "cash": 1200.0,
+ "cash": 1197.9377402684563,
  "open": {
-  "2Aw8X6U6QYefzEt17tSpFks1rd8p4EtzaeFPgpvupump": {
-   "name": "SpaceChip",
-   "entry": 5.96e-05,
-   "t0": 1797460079.16125,
-   "rs_left": 386.0,
-   "half_sold": false,
-   "realised": 0.0
-  },
   "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": {
    "name": "ASSTRA",
    "entry": 0.0002517,
@@ -793,6 +785,13 @@
    "pnl": -408.2,
    "held_h": 10.7,
    "day": "2026-12-16"
+  },
+  {
+   "mint": "2Aw8X6U6QYefzEt17tSpFks1rd8p4EtzaeFPgpvupump",
+   "name": "SpaceChip",
+   "pnl": -402.1,
+   "held_h": 0.2,
+   "day": "2026-12-17"
   }
  ],
  "last_summary_day": "2026-12-16",
