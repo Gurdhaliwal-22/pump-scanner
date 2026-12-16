@@ -1,10 +1,18 @@
 {
- "cash": 940.7062472634863,
+ "cash": 540.7062472634863,
  "open": {
   "3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump": {
    "name": "Zach",
    "entry": 0.0001387,
    "t0": 1797391409.2206342,
+   "rs_left": 386.0,
+   "half_sold": false,
+   "realised": 0.0
+  },
+  "GJLKtW15jjnzZyZzbLvZmT4H9ioxhcMRJu9KutHDpump": {
+   "name": "NEURALINK",
+   "entry": 0.0002331,
+   "t0": 1797393748.6633456,
    "rs_left": 386.0,
    "half_sold": false,
    "realised": 0.0
