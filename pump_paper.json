@@ -1,23 +1,6 @@
 {
- "cash": 540.7062472634863,
- "open": {
-  "3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump": {
-   "name": "Zach",
-   "entry": 0.0001387,
-   "t0": 1797391409.2206342,
-   "rs_left": 386.0,
-   "half_sold": false,
-   "realised": 0.0
-  },
-  "GJLKtW15jjnzZyZzbLvZmT4H9ioxhcMRJu9KutHDpump": {
-   "name": "NEURALINK",
-   "entry": 0.0002331,
-   "t0": 1797393748.6633456,
-   "rs_left": 386.0,
-   "half_sold": false,
-   "realised": 0.0
-  }
- },
+ "cash": 525.5609143118921,
+ "open": {},
  "closed": [
   {
    "mint": "GRMRQSkBGg2Cc8Y9GePNBcJVk49YepWkXUDQBXAMpump",
@@ -778,6 +761,20 @@
    "name": "GIVEMAS",
    "pnl": -405.4,
    "held_h": 0.4,
+   "day": "2026-12-16"
+  },
+  {
+   "mint": "3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump",
+   "name": "Zach",
+   "pnl": -406.9,
+   "held_h": 11.3,
+   "day": "2026-12-16"
+  },
+  {
+   "mint": "GJLKtW15jjnzZyZzbLvZmT4H9ioxhcMRJu9KutHDpump",
+   "name": "NEURALINK",
+   "pnl": -408.2,
+   "held_h": 10.7,
    "day": "2026-12-16"
   }
  ],
