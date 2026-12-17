@@ -1,5 +1,5 @@
 {
- "cash": 2000.0,
+ "cash": 1798.4977436110535,
  "open": {},
  "closed": [
   {
@@ -797,6 +797,13 @@
    "pnl": 322.0,
    "held_h": 18.4,
    "day": "2026-12-17"
+  },
+  {
+   "mint": "JAup4CEo5oRvFdEaLQY55cfV7j1SGZAMFtMSfyPipump",
+   "name": "TOYS",
+   "pnl": -201.5,
+   "held_h": 0.1,
+   "day": "2026-12-18"
   }
  ],
  "last_summary_day": "2026-12-17",
