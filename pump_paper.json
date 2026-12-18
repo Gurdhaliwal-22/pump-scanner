@@ -1,15 +1,6 @@
 {
- "cash": 1398.4977436110535,
- "open": {
-  "HmC6344wii22uWfY2GvQ64JzzFXrfiV2d2wYFttgbXc3": {
-   "name": "MULTIPOOL",
-   "entry": 7.163e-05,
-   "t0": 1797611129.883883,
-   "rs_left": 386.0,
-   "half_sold": false,
-   "realised": 0.0
-  }
- },
+ "cash": 1563.5363224188156,
+ "open": {},
  "closed": [
   {
    "mint": "GRMRQSkBGg2Cc8Y9GePNBcJVk49YepWkXUDQBXAMpump",
@@ -812,6 +803,13 @@
    "name": "TOYS",
    "pnl": -201.5,
    "held_h": 0.1,
+   "day": "2026-12-18"
+  },
+  {
+   "mint": "HmC6344wii22uWfY2GvQ64JzzFXrfiV2d2wYFttgbXc3",
+   "name": "MULTIPOOL",
+   "pnl": -235.0,
+   "held_h": 0.5,
    "day": "2026-12-18"
   }
  ],
