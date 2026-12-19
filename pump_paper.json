@@ -1,5 +1,5 @@
 {
- "cash": 425.6135789473684,
+ "cash": 25.61357894736841,
  "open": {
   "HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump": {
    "name": "SixM",
@@ -22,6 +22,14 @@
    "name": "STONKMAS",
    "entry": 0.0001259,
    "t0": 1797720325.0451024,
+   "rs_left": 386.0,
+   "half_sold": false,
+   "realised": 0.0
+  },
+  "GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump": {
+   "name": "SANTABALLS",
+   "entry": 7.953e-05,
+   "t0": 1797723205.0638337,
    "rs_left": 386.0,
    "half_sold": false,
    "realised": 0.0
