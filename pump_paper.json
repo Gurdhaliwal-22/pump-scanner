@@ -1,10 +1,10 @@
 {
- "cash": 1600.0,
+ "cash": 1194.5098732379874,
  "open": {
-  "EVYrvi8aFbeGTkbxwxd1bHUUPdXV6ENUra3VB4Hipump": {
-   "name": "HIGHER",
-   "entry": 9.719e-05,
-   "t0": 1797626537.2266004,
+  "AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump": {
+   "name": "ATTENTION",
+   "entry": 7.297e-05,
+   "t0": 1797638551.4741502,
    "rs_left": 386.0,
    "half_sold": false,
    "realised": 0.0
@@ -820,6 +820,13 @@
    "pnl": -235.0,
    "held_h": 0.5,
    "day": "2026-12-18"
+  },
+  {
+   "mint": "EVYrvi8aFbeGTkbxwxd1bHUUPdXV6ENUra3VB4Hipump",
+   "name": "HIGHER",
+   "pnl": -405.5,
+   "held_h": 3.3,
+   "day": "2026-12-19"
   }
  ],
  "last_summary_day": "2026-12-18",
