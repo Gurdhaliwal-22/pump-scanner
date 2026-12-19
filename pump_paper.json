@@ -1,6 +1,15 @@
 {
- "cash": 2000.0,
- "open": {},
+ "cash": 1600.0,
+ "open": {
+  "HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump": {
+   "name": "SixM",
+   "entry": 0.0001856,
+   "t0": 1797710485.4793916,
+   "rs_left": 386.0,
+   "half_sold": false,
+   "realised": 0.0
+  }
+ },
  "closed": [
   {
    "mint": "GRMRQSkBGg2Cc8Y9GePNBcJVk49YepWkXUDQBXAMpump",
