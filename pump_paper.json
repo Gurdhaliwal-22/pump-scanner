@@ -1,5 +1,5 @@
 {
- "cash": 794.5098732379874,
+ "cash": 561.6173042220732,
  "open": {
   "AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump": {
    "name": "ATTENTION",
@@ -9,10 +9,10 @@
    "half_sold": false,
    "realised": 0.0
   },
-  "6BE1gx1fsRkUehSkwsXs468wqgQWfRMaCprHBaA5pump": {
-   "name": "Jesus",
-   "entry": 0.0003079,
-   "t0": 1797639571.4868057,
+  "ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump": {
+   "name": "Claude",
+   "entry": 0.0002008,
+   "t0": 1797640051.5140333,
    "rs_left": 386.0,
    "half_sold": false,
    "realised": 0.0
@@ -834,6 +834,13 @@
    "name": "HIGHER",
    "pnl": -405.5,
    "held_h": 3.3,
+   "day": "2026-12-19"
+  },
+  {
+   "mint": "6BE1gx1fsRkUehSkwsXs468wqgQWfRMaCprHBaA5pump",
+   "name": "Jesus",
+   "pnl": -232.9,
+   "held_h": 0.1,
    "day": "2026-12-19"
   }
  ],
