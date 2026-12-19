@@ -1,13 +1,14 @@
 {
- "cash": 400.0,
+ "cash": 425.6135789473684,
  "open": {
   "HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump": {
    "name": "SixM",
    "entry": 0.0001856,
    "t0": 1797710485.4793916,
-   "rs_left": 386.0,
-   "half_sold": false,
-   "realised": 0.0
+   "rs_left": 193.0,
+   "half_sold": true,
+   "realised": 379.9639870689655,
+   "entry_after_half": 0.0003788
   },
   "As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump": {
    "name": "CA",
@@ -21,14 +22,6 @@
    "name": "STONKMAS",
    "entry": 0.0001259,
    "t0": 1797720325.0451024,
-   "rs_left": 386.0,
-   "half_sold": false,
-   "realised": 0.0
-  },
-  "A1q8LYpFrsaUVjAwzbag1PSFvpGd5HmPtV24y1Dupump": {
-   "name": "SANTADOGE",
-   "entry": 7.524e-05,
-   "t0": 1797720865.0729823,
    "rs_left": 386.0,
    "half_sold": false,
    "realised": 0.0
@@ -886,6 +879,13 @@
    "pnl": -408.2,
    "held_h": 4.6,
    "day": "2026-12-19"
+  },
+  {
+   "mint": "A1q8LYpFrsaUVjAwzbag1PSFvpGd5HmPtV24y1Dupump",
+   "name": "SANTADOGE",
+   "pnl": -374.4,
+   "held_h": 0.2,
+   "day": "2026-12-20"
   }
  ],
  "last_summary_day": "2026-12-19",
