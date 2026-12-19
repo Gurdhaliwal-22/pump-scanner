@@ -1,5 +1,5 @@
 {
- "cash": 800.0,
+ "cash": 400.0,
  "open": {
   "HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump": {
    "name": "SixM",
@@ -21,6 +21,14 @@
    "name": "STONKMAS",
    "entry": 0.0001259,
    "t0": 1797720325.0451024,
+   "rs_left": 386.0,
+   "half_sold": false,
+   "realised": 0.0
+  },
+  "A1q8LYpFrsaUVjAwzbag1PSFvpGd5HmPtV24y1Dupump": {
+   "name": "SANTADOGE",
+   "entry": 7.524e-05,
+   "t0": 1797720865.0729823,
    "rs_left": 386.0,
    "half_sold": false,
    "realised": 0.0
