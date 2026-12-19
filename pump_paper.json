@@ -1,10 +1,26 @@
 {
- "cash": 1600.0,
+ "cash": 800.0,
  "open": {
   "HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump": {
    "name": "SixM",
    "entry": 0.0001856,
    "t0": 1797710485.4793916,
+   "rs_left": 386.0,
+   "half_sold": false,
+   "realised": 0.0
+  },
+  "As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump": {
+   "name": "CA",
+   "entry": 9.952e-05,
+   "t0": 1797720145.151886,
+   "rs_left": 386.0,
+   "half_sold": false,
+   "realised": 0.0
+  },
+  "Fv22hpWNMbekMgVEWD8xT7JVhssoBkcjVjhvtc2Ppump": {
+   "name": "STONKMAS",
+   "entry": 0.0001259,
+   "t0": 1797720325.0451024,
    "rs_left": 386.0,
    "half_sold": false,
    "realised": 0.0
