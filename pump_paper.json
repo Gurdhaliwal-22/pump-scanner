@@ -1,10 +1,18 @@
 {
- "cash": 1194.5098732379874,
+ "cash": 794.5098732379874,
  "open": {
   "AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump": {
    "name": "ATTENTION",
    "entry": 7.297e-05,
    "t0": 1797638551.4741502,
+   "rs_left": 386.0,
+   "half_sold": false,
+   "realised": 0.0
+  },
+  "6BE1gx1fsRkUehSkwsXs468wqgQWfRMaCprHBaA5pump": {
+   "name": "Jesus",
+   "entry": 0.0003079,
+   "t0": 1797639571.4868057,
    "rs_left": 386.0,
    "half_sold": false,
    "realised": 0.0
