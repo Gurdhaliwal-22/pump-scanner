@@ -1,6 +1,15 @@
 {
- "cash": 584.9112280664517,
- "open": {},
+ "cash": 184.9112280664517,
+ "open": {
+  "GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump": {
+   "name": "SANTAMUS",
+   "entry": 0.0003048,
+   "t0": 1797679283.0453494,
+   "rs_left": 386.0,
+   "half_sold": false,
+   "realised": 0.0
+  }
+ },
  "closed": [
   {
    "mint": "GRMRQSkBGg2Cc8Y9GePNBcJVk49YepWkXUDQBXAMpump",
