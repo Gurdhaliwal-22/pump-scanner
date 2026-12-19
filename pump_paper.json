@@ -1,14 +1,6 @@
 {
- "cash": 153.83249824597763,
+ "cash": 368.8117280664518,
  "open": {
-  "AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump": {
-   "name": "ATTENTION",
-   "entry": 7.297e-05,
-   "t0": 1797638551.4741502,
-   "rs_left": 386.0,
-   "half_sold": false,
-   "realised": 0.0
-  },
   "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump": {
    "name": "Santa",
    "entry": 0.000216,
@@ -848,6 +840,13 @@
    "name": "Claude",
    "pnl": -407.8,
    "held_h": 5.1,
+   "day": "2026-12-19"
+  },
+  {
+   "mint": "AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump",
+   "name": "ATTENTION",
+   "pnl": -185.0,
+   "held_h": 6.0,
    "day": "2026-12-19"
   }
  ],
