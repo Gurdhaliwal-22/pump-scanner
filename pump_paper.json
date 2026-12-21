@@ -1,18 +1,10 @@
 {
- "cash": 720.3272875776461,
+ "cash": 897.7569466400678,
  "open": {
   "Ht94XUQdWKsFvTeWfCtZmGeUuzNJ1i8BmjTbDpj1pump": {
    "name": "XEXE",
    "entry": 0.000109,
    "t0": 1797816037.6382222,
-   "rs_left": 386.0,
-   "half_sold": false,
-   "realised": 0.0
-  },
-  "2D1DwmLATHnRbXVUxEvREtFZcz6y39MsguaxkV7Fpump": {
-   "name": "Library",
-   "entry": 7.978e-05,
-   "t0": 1797870610.688598,
    "rs_left": 386.0,
    "half_sold": false,
    "realised": 0.0
@@ -939,6 +931,13 @@
    "name": "MISANTHROPIC",
    "pnl": -181.7,
    "held_h": 15.6,
+   "day": "2026-12-21"
+  },
+  {
+   "mint": "2D1DwmLATHnRbXVUxEvREtFZcz6y39MsguaxkV7Fpump",
+   "name": "Library",
+   "pnl": -222.6,
+   "held_h": 0.4,
    "day": "2026-12-21"
   }
  ],
